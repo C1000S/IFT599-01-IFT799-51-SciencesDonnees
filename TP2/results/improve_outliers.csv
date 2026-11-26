@@ -1,0 +1,4 @@
+methode,n_points,f1_macro,precision_macro,recall_macro,ARI
+K-means sans anomalies (retrait 5%),28500,0.753,0.7942,0.753,0.4153
+K-means sans anomalies (retrait 10%),27000,0.7539,0.7982,0.7548,0.4278
+K-means sans anomalies (retrait 20%),24000,0.7397,0.8041,0.7395,0.4244

@@ -1,0 +1,11 @@
+attribut_1,attribut_2,chevauchement_BC,figure
+Valence,Joie,0.6089,hist_valence_intensity__happiness_intensity.png
+Peur,Joie,0.7391,hist_fear_intensity__happiness_intensity.png
+Colere,Joie,0.7454,hist_anger_intensity__happiness_intensity.png
+Joie,Tristesse,0.8116,hist_happiness_intensity__sadness_intensity.png
+Valence,Tristesse,0.8385,hist_valence_intensity__sadness_intensity.png
+Valence,Colere,0.9067,hist_valence_intensity__anger_intensity.png
+Valence,Peur,0.9508,hist_valence_intensity__fear_intensity.png
+Peur,Tristesse,0.9587,hist_fear_intensity__sadness_intensity.png
+Colere,Tristesse,0.9846,hist_anger_intensity__sadness_intensity.png
+Peur,Colere,0.9894,hist_fear_intensity__anger_intensity.png

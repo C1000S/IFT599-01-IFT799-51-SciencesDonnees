@@ -1,0 +1,2 @@
+methode,f1_macro,precision_macro,recall_macro,ARI,coeff_partition
+"Fuzzy C-means (K=3, 5 attributs)",0.7184,0.757,0.7221,0.3834,0.6181
